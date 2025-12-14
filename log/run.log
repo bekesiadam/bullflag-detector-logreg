@@ -1,0 +1,38 @@
+=== Bullflag detector pipeline started ===
+[1/3] Data processing
+[DATA] Using dataset from: /app/data/YH6M5S
+[DATA] Using annotated time series: EURUSD_1H_001.csv
+[DATA] Loaded time series with 30340 rows
+[DATA] Saved 54 segments
+[DATA] Metadata written to /app/output/processed/meta.json
+[2/3] Training
+[TRAIN] Train samples: 38
+[TRAIN] Test samples: 16
+[TRAIN] Train label distribution: {'Bearish Pennant': 4, 'Bearish Normal': 9, 'Bullish Pennant': 7, 'Bullish Normal': 13, 'Bearish Wedge': 3, 'Bullish Wedge': 2}
+[TRAIN] Test label distribution: {'Bearish Normal': 3, 'Bullish Normal': 4, 'Bearish Wedge': 2, 'Bearish Pennant': 2, 'Bullish Pennant': 4, 'Bullish Wedge': 1}
+[TRAIN][BASELINE] Majority label: Bullish Normal
+[TRAIN][BASELINE] Test accuracy: 0.2500
+[TRAIN][LOGREG] Test accuracy: 0.1250
+[TRAIN] Results saved to /app/output/train_result.json
+[3/3] Evaluation
+[EVAL] Starting evaluation
+[EVAL] Train size: 38
+[EVAL] Test size: 16
+
+[EVAL] Baseline model
+[EVAL] Majority label: Bullish Normal
+[EVAL] Test accuracy: 0.2500
+
+[EVAL] Logistic Regression model
+[EVAL] Test accuracy: 0.1250
+[EVAL] Confusion matrix:
+  Bearish Normal: {'Bearish Normal': 0, 'Bearish Pennant': 0, 'Bearish Wedge': 1, 'Bullish Normal': 0, 'Bullish Pennant': 1, 'Bullish Wedge': 1}
+  Bearish Pennant: {'Bearish Normal': 1, 'Bearish Pennant': 0, 'Bearish Wedge': 0, 'Bullish Normal': 1, 'Bullish Pennant': 0, 'Bullish Wedge': 0}
+  Bearish Wedge: {'Bearish Normal': 0, 'Bearish Pennant': 1, 'Bearish Wedge': 0, 'Bullish Normal': 0, 'Bullish Pennant': 1, 'Bullish Wedge': 0}
+  Bullish Normal: {'Bearish Normal': 1, 'Bearish Pennant': 0, 'Bearish Wedge': 0, 'Bullish Normal': 0, 'Bullish Pennant': 3, 'Bullish Wedge': 0}
+  Bullish Pennant: {'Bearish Normal': 0, 'Bearish Pennant': 2, 'Bearish Wedge': 0, 'Bullish Normal': 0, 'Bullish Pennant': 2, 'Bullish Wedge': 0}
+  Bullish Wedge: {'Bearish Normal': 0, 'Bearish Pennant': 0, 'Bearish Wedge': 0, 'Bullish Normal': 0, 'Bullish Pennant': 1, 'Bullish Wedge': 0}
+
+[EVAL] Evaluation results saved to /app/output/eval_result.json
+[EVAL] Evaluation finished successfully
+=== Pipeline finished successfully ===
